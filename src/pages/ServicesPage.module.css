@@ -1,0 +1,92 @@
+.hero {
+  position: relative;
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+  overflow: hidden;
+}
+
+.heroContent { max-width: 48rem; }
+
+.label {
+  color: hsl(var(--primary));
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.heroHeading { font-size: 2.25rem; font-weight: 700; margin-bottom: 1.5rem; }
+@media (min-width: 768px) { .heroHeading { font-size: 3rem; } }
+@media (min-width: 1024px) { .heroHeading { font-size: 3.75rem; } }
+
+.heroText { font-size: 1.25rem; color: hsl(var(--muted-foreground)); }
+
+.sectionHeader { text-align: center; max-width: 48rem; margin: 0 auto 4rem; }
+.sectionHeading { font-size: 1.875rem; font-weight: 700; margin-bottom: 1.5rem; }
+@media (min-width: 768px) { .sectionHeading { font-size: 2.25rem; } }
+
+.servicesList { display: flex; flex-direction: column; gap: 4rem; }
+
+.serviceRow { display: grid; gap: 3rem; align-items: center; }
+@media (min-width: 1024px) { .serviceRow { grid-template-columns: repeat(2, 1fr); } }
+
+.serviceContentReverse { order: 2; }
+@media (min-width: 1024px) { .serviceContentReverse { order: 2; } }
+
+.serviceVisualFirst { order: 1; }
+@media (min-width: 1024px) { .serviceVisualFirst { order: 1; } }
+
+.serviceTitle { font-size: 1.875rem; font-weight: 700; margin-bottom: 1rem; }
+@media (min-width: 768px) { .serviceTitle { font-size: 2.25rem; } }
+
+.serviceDesc { font-size: 1.125rem; color: hsl(var(--muted-foreground)); margin-bottom: 1.5rem; }
+
+.featureGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-bottom: 2rem; }
+
+.featureItem { display: flex; align-items: center; gap: 0.5rem; color: hsl(var(--foreground)); }
+
+.serviceVisual {
+  background: linear-gradient(to bottom right, hsl(var(--primary) / 0.1), hsl(var(--accent) / 0.1));
+  border-radius: 1.5rem;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.serviceVisualIcon { width: 8rem; height: 8rem; color: hsl(var(--primary) / 0.3); }
+
+.digitalGrid { display: grid; gap: 2rem; }
+@media (min-width: 768px) { .digitalGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .digitalGrid { grid-template-columns: repeat(3, 1fr); } }
+
+.digitalTitle { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; }
+.digitalDesc { color: hsl(var(--muted-foreground)); }
+
+.practiceGrid { display: grid; gap: 3rem; align-items: flex-start; }
+@media (min-width: 1024px) { .practiceGrid { grid-template-columns: repeat(2, 1fr); } }
+
+.practiceList { display: flex; flex-direction: column; gap: 1rem; }
+.practiceItem { display: flex; align-items: flex-start; gap: 0.75rem; color: hsl(var(--muted-foreground)); }
+
+.advantagesGrid { display: grid; gap: 2rem; margin-top: 3rem; }
+@media (min-width: 768px) { .advantagesGrid { grid-template-columns: repeat(2, 1fr); } }
+
+.advantageCard1 {
+  background: linear-gradient(to bottom right, hsl(var(--primary) / 0.1), hsl(var(--accent) / 0.1));
+  border-radius: 1.5rem;
+  padding: 2rem;
+}
+
+.advantageCard2 {
+  background: linear-gradient(to bottom right, hsl(var(--accent) / 0.1), hsl(var(--primary) / 0.1));
+  border-radius: 1.5rem;
+  padding: 2rem;
+}
+
+.advantageTitle { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+.advantageList { display: flex; flex-direction: column; gap: 1rem; color: hsl(var(--muted-foreground)); }
+
+.ctaText { font-size: 1.25rem; color: hsl(var(--muted-foreground)); margin-bottom: 2rem; max-width: 42rem; margin-left: auto; margin-right: auto; }

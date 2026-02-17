@@ -1,0 +1,92 @@
+.ctaCard {
+  background: linear-gradient(to bottom right, hsl(var(--primary)), hsl(var(--primary) / 0.8));
+  border-radius: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) { .ctaCard { padding: 3rem; } }
+@media (min-width: 1024px) { .ctaCard { padding: 4rem; } }
+
+.decorCircle1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 16rem;
+  height: 16rem;
+  background: hsl(0 0% 100% / 0.1);
+  border-radius: 9999px;
+  filter: blur(48px);
+}
+
+.decorCircle2 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 12rem;
+  height: 12rem;
+  background: hsl(0 0% 100% / 0.05);
+  border-radius: 9999px;
+  filter: blur(32px);
+}
+
+.sparkle1 {
+  position: absolute;
+  top: 2.5rem;
+  left: 2.5rem;
+  opacity: 0.2;
+}
+
+.sparkle2 {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  opacity: 0.15;
+}
+
+.gridOverlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: hsl(var(--primary-foreground));
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) { .heading { font-size: 2.25rem; } }
+@media (min-width: 1024px) { .heading { font-size: 3rem; } }
+
+.subtext {
+  font-size: 1.125rem;
+  color: hsl(var(--primary-foreground) / 0.8);
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) { .subtext { font-size: 1.25rem; } }
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) { .buttons { flex-direction: row; } }

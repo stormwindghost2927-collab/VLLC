@@ -1,0 +1,37 @@
+.hero { position: relative; padding-top: 8rem; padding-bottom: 5rem; overflow: hidden; }
+.heroContent { max-width: 48rem; }
+.label { color: hsl(var(--primary)); font-weight: 600; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem; display: block; }
+.heroHeading { font-size: 2.25rem; font-weight: 700; margin-bottom: 1.5rem; }
+@media (min-width: 768px) { .heroHeading { font-size: 3rem; } }
+@media (min-width: 1024px) { .heroHeading { font-size: 3.75rem; } }
+.heroText { font-size: 1.25rem; color: hsl(var(--muted-foreground)); }
+
+.contactGrid { display: grid; gap: 3rem; }
+@media (min-width: 1024px) { .contactGrid { grid-template-columns: repeat(2, 1fr); gap: 4rem; } }
+
+.formTitle { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+.form { display: flex; flex-direction: column; gap: 1.5rem; }
+.formRow { display: grid; gap: 1.5rem; }
+@media (min-width: 768px) { .formRow { grid-template-columns: repeat(2, 1fr); } }
+.formLabel { display: block; font-size: 0.875rem; font-weight: 500; margin-bottom: 0.5rem; }
+
+.contactDesc { color: hsl(var(--muted-foreground)); margin-bottom: 2rem; }
+
+.infoGrid { display: grid; gap: 1.5rem; }
+@media (min-width: 640px) { .infoGrid { grid-template-columns: repeat(2, 1fr); } }
+.infoItem { display: flex; gap: 1rem; }
+.infoTitle { font-weight: 600; margin-bottom: 0.25rem; }
+.infoContent { color: hsl(var(--foreground)); }
+.infoDesc { font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
+
+.quickLinks { margin-top: 2rem; padding: 1.5rem; border-radius: 1rem; background: hsl(var(--primary) / 0.05); border: 1px solid hsl(var(--primary) / 0.1); }
+.quickLinksTitle { font-weight: 600; margin-bottom: 1rem; }
+.quickLinksGrid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.quickLinkBadge { padding: 0.25rem 0.75rem; font-size: 0.875rem; border-radius: 9999px; background: hsl(var(--primary) / 0.1); color: hsl(var(--primary)); }
+
+.faqHeader { text-align: center; margin-bottom: 3rem; }
+.faqHeading { font-size: 1.875rem; font-weight: 700; margin-bottom: 1rem; }
+@media (min-width: 768px) { .faqHeading { font-size: 2.25rem; } }
+.faqList { max-width: 48rem; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem; }
+.faqQuestion { font-weight: 600; margin-bottom: 0.5rem; }
+.faqAnswer { color: hsl(var(--muted-foreground)); }
